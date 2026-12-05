@@ -1,0 +1,99 @@
+body {
+  background-color: #f3f6fb;
+  color: #333333;
+}
+
+/* Header */
+.header {
+  background-color: #1a4a7c;
+  color: #ffffff;
+}
+
+.subtitle {
+  color: #a9d1f5;
+}
+
+.menu-item {
+  float: left;
+  background-color: #2f5f93;
+}
+
+.menu-item a {
+  color: #ffffff;
+}
+
+.header h1 {
+  text-align: center;
+}
+
+.sub-title {
+  text-align: center;
+}
+
+/* About */
+.profile-img {
+  float: left;
+  width: 10%
+}
+
+.button {
+  background-color: #0b63a8;
+  color: #ffffff;
+}
+
+/* Skills */
+.skill {
+  float: left;
+  background-color: #f5f9ff;
+}
+
+.skill h3 {
+  color: #0b63a8;
+}
+
+/* Experience */
+.job {
+  background-color: #f8fafc;
+}
+
+.job img {
+  float: left;
+}
+
+.job h4 {
+  color: #0b63a8;
+}
+
+.job img{
+  width: 10%;
+}
+
+/* Contact */
+.contact {
+  background-color: #1a4a7c;
+  color: #ffffff;
+}
+
+.contact-link {
+  float: left;
+  background-color: #2f5f93;
+}
+
+.contact-link a {
+  color: #ffffff;
+}
+
+/* Footer */
+.footer {
+  background-color: #04193a;
+  color: #ffffff;
+}
+
+.footer p{
+  text-align: center;
+}
+
+/* Clear Floats */
+.clear {
+  clear: both;
+}
